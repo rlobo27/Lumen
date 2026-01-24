@@ -11,6 +11,8 @@ const tintColorDark = '#fff';
 export const Colors = {
   light: {
     text: '#11181C',
+    textSecondary: '#666666',
+    textTerciary: '#999999',
     background: '#fff',
     tint: tintColorLight,
     icon: '#687076',
@@ -19,6 +21,8 @@ export const Colors = {
   },
   dark: {
     text: '#ECEDEE',
+    textSecondary: '#9BA1A6',
+    textTerciary: '#6C7378',
     background: '#151718',
     tint: tintColorDark,
     icon: '#9BA1A6',
